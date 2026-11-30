@@ -20,11 +20,21 @@ const SECTION_META = {
   'Com Mola': { kicker: 'Com Mola', desc: 'Sistema de mola/sapatinho para fixação firme da isca.' },
 };
 
+// Grupos principais (chips no topo): separam premium, tradicionais, com mola e jig heads
+const GROUPS = [
+  { key: 'premium', label: '匠 Premium Quimipoint', cats: ['Anzóis Premium'], premium: true },
+  { key: 'trad', label: 'Anzóis Tradicionais', cats: ['Anzóis'] },
+  { key: 'mola', label: 'Com Mola', cats: ['Com Mola'] },
+  { key: 'jig', label: 'Jig Heads', cats: ['90°', '60°', 'EWG', 'Jig Heads'] },
+];
+const SECTION_LABEL = { 'Anzóis': 'Anzóis Tradicionais' };
+
 export default function Catalog() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [filterCategory, setFilterCategory] = useState('All');
   const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [group, setGroup] = useState('All');
 
   useEffect(() => {
     (async () => {
@@ -45,12 +55,15 @@ export default function Catalog() {
   }, []);
 
   const filtered = products.filter((p) => {
+    const g = GROUPS.find((x) => x.key === group);
+    const matchesGroup = !g || g.cats.includes(p.category);
     const matchesCat = filterCategory === 'All' || p.category === filterCategory;
-    return matchesCat;
+    return matchesGroup && matchesCat;
   });
 
   const featured = products.find((p) => p.premium && p.images.length > 0) || products[0];
   const sectioned = filterCategory === 'All';
+  const pickGroup = (k) => { setGroup(k); setFilterCategory('All'); };
 
   const grouped = SECTION_ORDER.map((sec) => ({
     section: sec,
@@ -108,6 +121,16 @@ export default function Catalog() {
       </section>
 
       <main className="main-wrap" id="catalogo-secao" style={{ paddingTop: '3rem' }}>
+        {/* Grupos principais */}
+        <nav className="group-chips" aria-label="Tipos de anzol">
+          <button type="button" className={`group-chip ${group === 'All' && filterCategory === 'All' ? 'active' : ''}`} onClick={() => pickGroup('All')}>Todos</button>
+          {GROUPS.map((g) => (
+            <button key={g.key} type="button" className={`group-chip ${g.premium ? 'premium' : ''} ${group === g.key ? 'active' : ''}`} onClick={() => pickGroup(g.key)}>
+              {g.label}
+            </button>
+          ))}
+        </nav>
+
         {/* Busca + filtros */}
         <section className="panel" aria-label="Painel de Busca e Filtros">
           <div className="tools">
@@ -130,14 +153,14 @@ export default function Catalog() {
                 </svg>
               </button>
               <div className={`categories-dropdown ${dropdownOpen ? 'active' : ''}`}>
-                <button className={`dropdown-item ${filterCategory === 'All' ? 'active' : ''}`} onClick={() => { setFilterCategory('All'); setDropdownOpen(false); }} type="button">
+                <button className={`dropdown-item ${filterCategory === 'All' ? 'active' : ''}`} onClick={() => { setFilterCategory('All'); setGroup('All'); setDropdownOpen(false); }} type="button">
                   Todas as categorias
                 </button>
                 {CATEGORIES.map((c) => (
                   <button
                     key={c.key}
                     className={`dropdown-item ${filterCategory === c.key ? 'active' : ''} ${c.premium ? 'premium' : ''}`}
-                    onClick={() => { setFilterCategory(c.key); setDropdownOpen(false); }}
+                    onClick={() => { setFilterCategory(c.key); setGroup('All'); setDropdownOpen(false); }}
                     type="button"
                   >
                     {c.premium ? '匠 ' : ''}{c.label}
@@ -176,7 +199,7 @@ export default function Catalog() {
                 <header className="section-head">
                   <div>
                     <span className="section-kicker">{meta.kicker || section}</span>
-                    <h2 className="section-title">{section}</h2>
+                    <h2 className="section-title">{SECTION_LABEL[section] || section}</h2>
                     {meta.desc && <p className="section-desc">{meta.desc}</p>}
                   </div>
                   <span className="section-count">{items.length}</span>

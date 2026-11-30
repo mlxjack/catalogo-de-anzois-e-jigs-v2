@@ -19,11 +19,11 @@ export const CATEGORIES = [
 export const SECTION_ORDER = [
   'Anzóis Premium',
   'Anzóis',
-  'Jig Heads',
-  'EWG',
+  'Com Mola',
   '90°',
   '60°',
-  'Com Mola',
+  'EWG',
+  'Jig Heads',
 ];
 
 // Categorias cujos produtos (hoje divididos por cor) são agrupados por MODELO.
