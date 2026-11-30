@@ -1753,3 +1753,7 @@ a {
 .gallery-main { flex-direction: column; gap: 10px; }
 .gallery-main > img { flex: 1 1 auto; min-height: 0; width: 100%; max-width: 100%; max-height: none; object-fit: contain; }
 .gallery-main .gallery-caption { position: static; left: auto; right: auto; bottom: auto; width: 100%; flex: 0 0 auto; box-sizing: border-box; }
+
+/* Foto do card: com aspect-ratio na caixa, height:100% virava auto e fotos em pé estouravam (cortadas). Posiciona a foto dentro da caixa. */
+.product-card-media > a { position: absolute; inset: 0; display: block; }
+.product-card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
