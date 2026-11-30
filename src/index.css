@@ -1748,3 +1748,8 @@ a {
 .group-chip.active { background: var(--color-brand); border-color: var(--color-brand); color: #fff; }
 .group-chip.premium { border-color: rgba(212,175,55,.6); }
 .group-chip.premium.active { background: linear-gradient(135deg,#b0241f,#7a1511); border-color: #d4af37; color: #fdf6e6; }
+
+/* FOTO DA GALERIA SEM LEGENDA POR CIMA: a legenda cobria a parte de baixo da foto (parecia corte) */
+.gallery-main { flex-direction: column; gap: 10px; }
+.gallery-main > img { flex: 1 1 auto; min-height: 0; width: 100%; max-width: 100%; max-height: none; object-fit: contain; }
+.gallery-main .gallery-caption { position: static; left: auto; right: auto; bottom: auto; width: 100%; flex: 0 0 auto; box-sizing: border-box; }
