@@ -1765,3 +1765,117 @@ a {
 .categories-dropdown .dropdown-item.premium:hover { color: #7a4e0c; }
 .categories-dropdown .dropdown-item.active { background-color: var(--color-brand); color: #ffffff; }
 .categories-dropdown .dropdown-item.premium.active { color: #7a4e0c; }
+
+/* ---- UX produto (dez/2026): hierarquia dos botoes + barra fixa no celular ---- */
+.btn-whatsapp-outline {
+  background: #ffffff;
+  border: 1.5px solid var(--color-success);
+  color: var(--color-success-hover);
+  padding: 12px 20px;
+}
+.btn-whatsapp-outline:hover {
+  background: rgba(16, 185, 129, 0.08);
+}
+.btn-whatsapp-outline svg {
+  width: 18px;
+  height: 18px;
+}
+.action-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  font-size: 14px;
+}
+.action-links a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  padding: 4px 2px;
+}
+.action-links a:hover {
+  color: var(--color-brand);
+  text-decoration: underline;
+}
+
+.sticky-buy {
+  display: none;
+}
+@media (max-width: 768px) {
+  .sticky-buy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    background: #ffffff;
+    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.12);
+    transform: translateY(110%);
+    transition: transform 0.22s ease;
+  }
+  .sticky-buy.is-visible {
+    transform: translateY(0);
+  }
+  .sticky-buy-price {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+  .sticky-buy-price strong {
+    font-size: 17px;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+  }
+  .sticky-buy-old {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    text-decoration: line-through;
+  }
+  .sticky-buy .selecao-qty-stepper {
+    padding: 4px 6px;
+    gap: 4px;
+  }
+  .sticky-buy .selecao-qty-stepper button {
+    width: 32px;
+    height: 32px;
+  }
+  .sticky-buy .btn.sticky-buy-btn {
+    flex: 1;
+    width: auto;
+    padding: 12px 10px;
+  }
+  /* botao flutuante e aviso da Minha Selecao sobem acima da barra */
+  body.sticky-buy-on .ms-fab {
+    bottom: calc(86px + env(safe-area-inset-bottom));
+  }
+  body.sticky-buy-on .ms-toast {
+    bottom: calc(150px + env(safe-area-inset-bottom));
+  }
+  /* espaco para a barra nao cobrir o fim da pagina */
+  body.sticky-buy-on .main-footer {
+    padding-bottom: 90px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sticky-buy-title {
+    flex: 1 1 auto;
+  }
+  .sticky-buy-title strong {
+    font-size: 13px;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .sticky-buy-title + .selecao-qty-stepper + .sticky-buy-btn {
+    flex: 0 0 auto;
+    padding: 12px 16px;
+  }
+}
