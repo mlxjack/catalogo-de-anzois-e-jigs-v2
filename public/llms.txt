@@ -1,0 +1,84 @@
+# Chumbada Oficial — Catálogo de Anzóis & Jig Heads
+
+> Anzóis em várias medidas e modelos (incluindo a linha premium Quimipoint) e jig heads. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **sem preços**, para consulta de produtos. Os preços de atacado aparecem na loja B2B para lojistas aprovados.
+
+Todos os catálogos da Chumbada: https://catalogos.chumbada.com.br/ (resumo para IA: https://catalogos.chumbada.com.br/llms.txt)
+
+## Produtos (50)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Anzol 50457 (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-50457)
+- [Anzol 50656 (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-50656)
+- [Anzol 53117 (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-53117)
+- [Anzol A1 Kisu Premium QUIMIPOINT (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-a1-kisu-premium-quimipoint-pct-com-15)
+- [Anzol A4 Kisu Premium Quimipoint (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-a4-kisu-premium-quimipoint-pct-com-15)
+- [Anzol A5 Kisu Premium Quimipoint (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-a5-kisu-premium-quimipoint-pacote-com-15)
+- [Anzol Aji Sendou Premium](https://anzois.chumbada.com.br/#/product/anzol-aji-sendou-premium-pct-com-15)
+- [Anzol Akita Kitsune Premium (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-kitsune-premium-pct-com-15)
+- [Anzol Akita Kitsune Premium QUIMIPOINT (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-akita-kitsune-premium-quimipoint)
+- [Anzol Akita Sode Premium (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-sode-premium-pct-com-15)
+- [Anzol Akitasune (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-akitasune)
+- [Anzol Atleta Kisu Premium QUIMIPOINT](https://anzois.chumbada.com.br/#/product/anzol-kisu-libero-premium-quimipoint-pct-com-15-copia)
+- [Anzol Chinu (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-chinu)
+- [Anzol First Kisu Premium (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-first-kisu-premium-quimipoint-pct-com-15)
+- [Anzol Fune Karei Premium QUIMIPOINT](https://anzois.chumbada.com.br/#/product/anzol-fune-karei-premium-quimipoint-pct-com-15)
+- [Anzol Iseama (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-iseama)
+- [Anzol Izumezina (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-izumezina)
+- [Anzol Jig Head 60° Esférica](https://anzois.chumbada.com.br/#/product/anzol-jig-head-60-esferica)
+- [Anzol Jig Head 60° Facetada](https://anzois.chumbada.com.br/#/product/anzol-jig-head-60-facetada)
+- [Anzol Jig Head 90° Esférica](https://anzois.chumbada.com.br/#/product/anzol-jig-head-90-esferica)
+- [Anzol Jig Head 90° Facetada](https://anzois.chumbada.com.br/#/product/anzol-jig-head-90-facetada)
+- [Anzol Jig Head Offset 60º com Mola Sapatinho](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-60-com-mola-sapatinho)
+- [Anzol Jig Head Offset Articulada Café EWG](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulada-cafe-ewg)
+- [Anzol Jig Head Offset Articulada Football](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulada-football)
+- [Anzol Jig Head Offset Articulado Bullet EWG](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulado-bullet-ewg)
+- [Anzol Jig Head Offset Articulado Esférico EWG](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-articulado-esferico-ewg)
+- [Anzol Jig Head Offset Bananinha](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-bananinha)
+- [Anzol Jig Head Offset Esférico EWG](https://anzois.chumbada.com.br/#/product/anzol-jig-head-offset-esferico-ewg)
+- [Anzol Keiryu (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-keiryu)
+- [Anzol Kisu Libero Premium QUIMIPOINT (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-kisu-libero-premium-quimipoint-pct-com-15)
+- [Anzol Kitsune (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-kitsune)
+- [Anzol Maruseigo (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-maruseigo)
+- [Anzol Maruseigo XC (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-maruseigo-xc)
+- [Anzol Sode (Pct com 15)](https://anzois.chumbada.com.br/#/product/anzol-sode)
+- [Anzol Yamame Premium QUIMIPOINT](https://anzois.chumbada.com.br/#/product/anzol-yamame-premium-quimipoint-pct-com-15-copia)
+- [Jig Head AJI](https://anzois.chumbada.com.br/#/product/jighead-aji)
+- [Jig Head de Olho 60°](https://anzois.chumbada.com.br/#/product/jig-head-de-olho-60)
+- [Jig Head de Olho 90°](https://anzois.chumbada.com.br/#/product/jig-head-de-olho)
+- [Kit Anzol 60° com Mola - 10 unidades](https://anzois.chumbada.com.br/#/product/kit-anzol-60-com-mola-10-unidades)
+- [Kit Anzol 90° - 10 unidades](https://anzois.chumbada.com.br/#/product/kit-anzol-90-10-unidades)
+- [Kit Anzol EWG - 10 unidades](https://anzois.chumbada.com.br/#/product/kit-anzol-ewg-10-unidades)
+- [Kit Anzol Keiryu Ring Premium](https://anzois.chumbada.com.br/#/product/kit-anzol-keiryu-ring-premium)
+- [Kit Anzol Kibin Gold Premium](https://anzois.chumbada.com.br/#/product/kit-anzol-kibin-gold-premium)
+- [Kit Anzol Maruseigo Premium Bent](https://anzois.chumbada.com.br/#/product/kit-anzol-kibin-gold-premium-copia)
+- [Kit Anzol Shiro Kitsune Premium](https://anzois.chumbada.com.br/#/product/kit-anzol-shiro-kitsune-premium)
+- [Kit Anzol Sode Gold Premium](https://anzois.chumbada.com.br/#/product/kit-anzol-sode-gold-premium)
+- [Kit Jig Head Esférico Individual](https://anzois.chumbada.com.br/#/product/kit-jig-head-esferico-individual)
+- [Kit Jig Head Esférico Misto](https://anzois.chumbada.com.br/#/product/kit-jig-head-esferico-misto)
+- [Kit Jig Head Facetado Individual](https://anzois.chumbada.com.br/#/product/kit-jig-head-facetado-individual)
+- [Kit Jig Head Facetado Misto](https://anzois.chumbada.com.br/#/product/kit-jig-head-facetado-misto)
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
